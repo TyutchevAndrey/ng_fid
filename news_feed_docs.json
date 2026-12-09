@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:00:17.006Z",
+  "updated_at": "2026-12-09T06:00:17.461Z",
   "news": [
     {
       "id": 1,
@@ -811,6 +811,18 @@
         "https://storage.yandexcloud.net/ngstroy/news_app/62-2.jpg",
         "https://storage.yandexcloud.net/ngstroy/news_app/62-3.jpg",
         "https://storage.yandexcloud.net/ngstroy/news_app/62-4.jpg"
+      ],
+      "visibility": "visible"
+    },
+    {
+      "id": 63,
+      "title": "Дарим 1 млн рублей на покупку квартиры!\r",
+      "preview": "Получите самую большую скидку в этом году\r",
+      "text": "При покупке квартиры в доме 6-1 в ЖК Южный мы дарим скидку до 1 млн рублей на определенные лоты. О том, какие планировки с дополнительной выгодой доступны сейчас, узнайте по телефону  +7 (4822) 415-888 или у вашего персонального менеджера.\r\n",
+      "date": "2026-12-09T09:00:00.000Z",
+      "images": [
+        "https://storage.yandexcloud.net/ngstroy/news_app/63-1.jpg",
+        "https://storage.yandexcloud.net/ngstroy/news_app/63-2.jpg"
       ],
       "visibility": "visible"
     }
