@@ -2042,32 +2042,6 @@
         }
       },
       {
-        "id": "17211475",
-        "building_id": "154794",
-        "complex_id": "34301",
-        "title": "Есенинские поля, Есенинские поля 36-2, Секция 2, №352",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/6a22ae9c5c00e.jpg",
-        "number": 352,
-        "entrance": 2,
-        "floor": 13,
-        "rooms": 1,
-        "square_meters": 34.77,
-        "price": "5310944",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "9.3"
-            }
-          ]
-        }
-      },
-      {
         "id": "17211476",
         "building_id": "154794",
         "complex_id": "34301",
@@ -2583,32 +2557,6 @@
             {
               "title": "Жилая площадь, м²",
               "value": "21.86"
-            }
-          ]
-        }
-      },
-      {
-        "id": "18880634",
-        "building_id": "168040",
-        "complex_id": "34301",
-        "title": "Есенинские поля, Есенинские поля 15-1, Секция 1, №20",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/6b2240558062e.jpg",
-        "number": 20,
-        "entrance": 1,
-        "floor": 3,
-        "rooms": 1,
-        "square_meters": 34.75,
-        "price": "4879595",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "10.21"
             }
           ]
         }
@@ -3758,32 +3706,6 @@
         }
       },
       {
-        "id": "17237428",
-        "building_id": "154857",
-        "complex_id": "16754",
-        "title": "Южный, Южный 6-1, Секция 1, №56",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/69ca4233a92fa.jpg",
-        "number": 56,
-        "entrance": 1,
-        "floor": 6,
-        "rooms": 1,
-        "square_meters": 40.1,
-        "price": "5895542",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "14.7"
-            }
-          ]
-        }
-      },
-      {
         "id": "17237434",
         "building_id": "154857",
         "complex_id": "16754",
@@ -4304,32 +4226,6 @@
         }
       },
       {
-        "id": "17237498",
-        "building_id": "154857",
-        "complex_id": "16754",
-        "title": "Южный, Южный 6-1, Секция 1, №126",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/69ca4acb160d6.jpg",
-        "number": 126,
-        "entrance": 1,
-        "floor": 13,
-        "rooms": 2,
-        "square_meters": 54.3,
-        "price": "8335647",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "14.2"
-            }
-          ]
-        }
-      },
-      {
         "id": "17237499",
         "building_id": "154857",
         "complex_id": "16754",
@@ -4395,32 +4291,6 @@
         "rooms": 1,
         "square_meters": 44.7,
         "price": "7144848",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "14.2"
-            }
-          ]
-        }
-      },
-      {
-        "id": "17237503",
-        "building_id": "154857",
-        "complex_id": "16754",
-        "title": "Южный, Южный 6-1, Секция 1, №131",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/69cb62edb8ab9.jpg",
-        "number": 131,
-        "entrance": 1,
-        "floor": 13,
-        "rooms": 3,
-        "square_meters": 82.9,
-        "price": "11336990",
         "options": {
           "is_booked": false,
           "old_price": null,
