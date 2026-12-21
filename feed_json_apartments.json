@@ -1470,6 +1470,32 @@
         }
       },
       {
+        "id": "17668293",
+        "building_id": "156592",
+        "complex_id": "47855",
+        "title": "ЖК ТОТ, ТОТ 3 3-4, Секция 4, №268",
+        "type": "apartment",
+        "parking_slot_type": null,
+        "plan": "https://pb641.profitbase.ru/uploads/preset/641/6a7ad915c8f4c.jpg",
+        "number": 268,
+        "entrance": 4,
+        "floor": 9,
+        "rooms": 1,
+        "square_meters": 39.96,
+        "price": "6739414",
+        "options": {
+          "is_booked": false,
+          "old_price": null,
+          "is_action": false,
+          "custom_fields": [
+            {
+              "title": "Жилая площадь, м²",
+              "value": "13.25"
+            }
+          ]
+        }
+      },
+      {
         "id": "17211340",
         "building_id": "154794",
         "complex_id": "34301",
@@ -1517,32 +1543,6 @@
             {
               "title": "Жилая площадь, м²",
               "value": "21.33"
-            }
-          ]
-        }
-      },
-      {
-        "id": "17211401",
-        "building_id": "154794",
-        "complex_id": "34301",
-        "title": "Есенинские поля, Есенинские поля 36-2, Секция 2, №278",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/6a229caf8f702.jpg",
-        "number": 278,
-        "entrance": 2,
-        "floor": 6,
-        "rooms": 1,
-        "square_meters": 21.38,
-        "price": "3749453",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "15.32"
             }
           ]
         }
@@ -1647,32 +1647,6 @@
             {
               "title": "Жилая площадь, м²",
               "value": "13.73"
-            }
-          ]
-        }
-      },
-      {
-        "id": "17211432",
-        "building_id": "154794",
-        "complex_id": "34301",
-        "title": "Есенинские поля, Есенинские поля 36-2, Секция 2, №309",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/6a229a95ba9cc.jpg",
-        "number": 309,
-        "entrance": 2,
-        "floor": 9,
-        "rooms": 2,
-        "square_meters": 55.01,
-        "price": "7869951",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "22.97"
             }
           ]
         }
@@ -3987,32 +3961,6 @@
             {
               "title": "Жилая площадь, м²",
               "value": "13"
-            }
-          ]
-        }
-      },
-      {
-        "id": "17237470",
-        "building_id": "154857",
-        "complex_id": "16754",
-        "title": "Южный, Южный 6-1, Секция 1, №98",
-        "type": "apartment",
-        "parking_slot_type": null,
-        "plan": "https://pb641.profitbase.ru/uploads/preset/641/69ca49e0b84f3.jpg",
-        "number": 98,
-        "entrance": 1,
-        "floor": 10,
-        "rooms": 1,
-        "square_meters": 40.5,
-        "price": "6219342",
-        "options": {
-          "is_booked": false,
-          "old_price": null,
-          "is_action": false,
-          "custom_fields": [
-            {
-              "title": "Жилая площадь, м²",
-              "value": "13.4"
             }
           ]
         }
